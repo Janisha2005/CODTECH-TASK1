@@ -1,20 +1,32 @@
-##### Name: Janisha S 
-##### Company: CODTECH IT SOLUTIONS
-##### ID:CT08DS643
-##### Domain: Data Science
-##### Duration:12th December 2024 To 12th January 2024
-##### Mentor: Neela Santhosh Kumar
+# Exploratory Data Analysis of Stock Data
 
-## Overview of the project
-### Project: Exploratory Data Analysis (EDA) on stock Dataset
-### Objective:
-##### The objective of EDA in a stock price dataset is to understand the data, identify trends and patterns, check data quality, visualize key insights, summarize statistics, and prepare the data for further analysis or modeling.
-### Key Activities: 
-##### Data Cleaning: Handling missing and duplicate values
-##### Data Visualization: Visualizing the datas in charts
-##### Correct Data Types: Changing the data types to date and time format
-### Technologies Used:
-##### Python: Programming language
-##### Pandas: Used for data manipulatinu
-##### Numpy: Used for handling numerical values
-##### Matplotlib: Used to visualize the datas in charts 
+A CODTECH Data Science internship task focused on inspecting a stock-market dataset, cleaning the data, and visualising patterns before any downstream modelling.
+
+## Objective
+
+Explore the structure and quality of the stock dataset, identify trends over time, and communicate observations through summary statistics and charts.
+
+## Work Performed
+
+- Loaded and inspected the stock dataset using Pandas.
+- Checked for missing and duplicate records.
+- Converted date/time fields to suitable data types.
+- Used visualisations to examine stock data patterns.
+- Summarised observations from the exploratory analysis.
+
+## Tools
+
+Python, Pandas, NumPy, Matplotlib, Jupyter Notebook.
+
+## Project File
+
+- [EDA with stock dataset.ipynb](./EDA%20with%20stock%20dataset.ipynb)
+
+## Internship Context
+
+CODTECH IT Solutions · Data Science Internship  
+Duration recorded in the internship materials: 12 December 2024 – 12 January 2025.
+
+## Author
+
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha)
